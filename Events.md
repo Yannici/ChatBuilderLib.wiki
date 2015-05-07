@@ -8,13 +8,13 @@ In the new minecraft chat protocol it is possible to add events. There are two t
 The click event allows to add clickable links in the chat. At clicking there are several options to choose what does the click should do. This can easily combined with the [[hover event|Events#HoverEvent]]
 
 ### Actions
-* **OPEN_URL**
+* **OPEN_URL**  
   With the `OPEN_URL` action you can specify an url as value which will open on click.
-* **OPEN_FILE**
+* **OPEN_FILE**  
   The `OPEN_FILE` action allows to open a file. For this you have to specify the file path as value.
-* **RUN_COMMAND**
+* **RUN_COMMAND**  
   With the `RUN_COMMAND` action you can force the user to run a command on click. The command you can set in the value of the click event.
-* **SUGGEST_COMMAND**
+* **SUGGEST_COMMAND**  
   The `SUGGEST_COMMAND` action allows to write a specific text/command (set as event value) in the user's chat, but doesn't send it.
 
 ### Example usage
@@ -43,11 +43,11 @@ suggestCommand.setClickEvent(ChatClickEventAction.SUGGEST_COMMAND, "/quit");
 The hover event allows you to specify a text, item or achievement which will show in a tooltip when hovering the specific text. This can easily combined with the [[click event|Events#ClickEvent]].
 
 ### Actions
-* **SHOW_TEXT**
+* **SHOW_TEXT**  
   Will show a text in a tooltip on hover. This text can be formatted with ChatColor or minecraft color codes.
-* **SHOW_ACHIEVEMENT**
+* **SHOW_ACHIEVEMENT**  
   You can specify a achievement which will be displayed when hovering the text.
-* **SHOW_ITEM**
+* **SHOW_ITEM**  
   You can set a item, formatted as json, which will be displayed in a tooltip when hovering the text.
 
 ### Example usage
